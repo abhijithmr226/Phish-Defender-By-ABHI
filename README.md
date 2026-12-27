@@ -95,3 +95,9 @@ Visit http://localhost:5173 to view the application in your browser.
 
 ✅ Easily deployable to platforms like Vercel, Netlify, or GitHub Pages
 
+---
+
+## Contributing & Support
+
+- Bug reports and detection improvements are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
+- If you find this useful, please leave a **star** on GitHub!
